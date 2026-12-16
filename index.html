@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUREVA — Digital Web Agency | Web Development & E-Commerce</title>
+  <meta name="description" content="AUREVA builds high-converting websites, custom e-commerce stores, and scalable business platforms. 970+ projects delivered with 24/7 support." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+          },
+          colors: {
+            dark: '#07080D',
+            card: '#0F111A',
+            borderDark: '#1E2235',
+            accent: '#6366F1',
+            accentGlow: '#8B5CF6',
+            gold: '#F59E0B'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-dark text-slate-200 antialiased selection:bg-accent selection:text-white overflow-x-hidden">
+
+  <!-- Ambient Background Glows -->
+  <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+    <div class="absolute -top-40 -left-40 w-96 h-96 bg-indigo-600/20 rounded-full blur-[130px]"></div>
+    <div class="absolute top-1/3 -right-40 w-96 h-96 bg-purple-600/15 rounded-full blur-[140px]"></div>
+    <div class="absolute bottom-0 left-1/3 w-96 h-96 bg-cyan-500/10 rounded-full blur-[130px]"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="fixed top-0 inset-x-0 z-50 backdrop-blur-xl bg-dark/75 border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-cyan-400 flex items-center justify-center font-display font-bold text-white text-xl shadow-lg shadow-indigo-500/25 group-hover:scale-105 transition">
+          A
+        </div>
+        <span class="font-display font-bold text-2xl tracking-wider text-white">AUREVA</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+        <a href="#services" class="hover:text-white transition">Services</a>
+        <a href="#stats" class="hover:text-white transition">Track Record</a>
+        <a href="#work" class="hover:text-white transition">Our Work</a>
+        <a href="#why-us" class="hover:text-white transition">Why AUREVA</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </nav>
+
+      <div class="hidden md:flex items-center gap-3">
+        <a href="#" data-whatsapp class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-emerald-500/20">
+          <i class="fa-brands fa-whatsapp text-lg"></i>
+          <span>Chat on WhatsApp</span>
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-slate-300 hover:text-white hover:bg-white/5">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden bg-card/95 backdrop-blur-xl border-b border-white/10 px-6 py-5 space-y-4">
+      <a href="#services" class="block text-slate-300 hover:text-white font-medium">Services</a>
+      <a href="#stats" class="block text-slate-300 hover:text-white font-medium">Track Record</a>
+      <a href="#work" class="block text-slate-300 hover:text-white font-medium">Our Work</a>
+      <a href="#why-us" class="block text-slate-300 hover:text-white font-medium">Why AUREVA</a>
+      <a href="#contact" class="block text-slate-300 hover:text-white font-medium">Contact</a>
+      <a href="#" data-whatsapp class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-emerald-500 text-slate-950 font-bold text-sm">
+        <i class="fa-brands fa-whatsapp text-lg"></i>
+        <span>Chat on WhatsApp</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative z-10 pt-36 pb-20 lg:pt-44 lg:pb-28 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs sm:text-sm font-medium text-indigo-300 mb-8 reveal">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Trusted Digital Agency • 2022 – 2026</span>
+      </div>
+
+      <h1 class="font-display font-bold text-4xl sm:text-6xl lg:text-7xl text-white tracking-tight leading-[1.1] max-w-4xl mx-auto reveal">
+        We Build High-Converting <br class="hidden sm:block" />
+        <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-cyan-300 bg-clip-text text-transparent">
+          Websites & E-Commerce
+        </span>
+      </h1>
+
+      <p class="mt-6 text-base sm:text-lg lg:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed reveal">
+        From custom business websites to high-speed online stores, <strong class="text-white">AUREVA</strong> turns your vision into a revenue-generating digital brand — backed by 24/7 customer support.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 reveal">
+        <a href="#" data-whatsapp class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-full bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-semibold text-base shadow-xl shadow-indigo-600/25 transition transform hover:-translate-y-0.5">
+          <i class="fa-brands fa-whatsapp text-xl"></i>
+          <span>Start Your Project Now</span>
+        </a>
+        <a href="#work" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold text-base transition">
+          <span>Explore Recent Work</span>
+          <i class="fa-solid fa-arrow-right text-sm"></i>
+        </a>
+      </div>
+
+      <!-- Trust Badges -->
+      <div class="mt-14 pt-8 border-t border-white/5 flex flex-wrap items-center justify-center gap-6 sm:gap-12 text-xs sm:text-sm text-slate-400 reveal">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-circle-check text-emerald-400"></i>
+          <span>Fast Delivery</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-circle-check text-emerald-400"></i>
+          <span>100% Mobile Responsive</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-circle-check text-emerald-400"></i>
+          <span>SEO & Speed Optimized</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-circle-check text-emerald-400"></i>
+          <span>24/7 Live Support Team</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section id="stats" class="relative z-10 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="glass-card p-6 sm:p-8 rounded-2xl text-center reveal">
+          <div class="text-3xl sm:text-5xl font-display font-bold text-white">
+            <span class="counter" data-target="970">0</span>+
+          </div>
+          <p class="mt-2 text-sm sm:text-base text-slate-400 font-medium">Projects Completed</p>
+        </div>
+
+        <div class="glass-card p-6 sm:p-8 rounded-2xl text-center reveal">
+          <div class="text-3xl sm:text-5xl font-display font-bold text-indigo-400">
+            <span class="counter" data-target="900">0</span>+
+          </div>
+          <p class="mt-2 text-sm sm:text-base text-slate-400 font-medium">Satisfied Customers</p>
+        </div>
+
+        <div class="glass-card p-6 sm:p-8 rounded-2xl text-center reveal">
+          <div class="text-3xl sm:text-5xl font-display font-bold text-purple-400">
+            2022–2026
+          </div>
+          <p class="mt-2 text-sm sm:text-base text-slate-400 font-medium">Proven Experience</p>
+        </div>
+
+        <div class="glass-card p-6 sm:p-8 rounded-2xl text-center reveal">
+          <div class="text-3xl sm:text-5xl font-display font-bold text-emerald-400">
+            24/7
+          </div>
+          <p class="mt-2 text-sm sm:text-base text-slate-400 font-medium">Customer Support Team</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="relative z-10 py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+        <span class="text-indigo-400 font-semibold text-sm uppercase tracking-widest">Our Expertise</span>
+        <h2 class="mt-3 font-display font-bold text-3xl sm:text-5xl text-white">Solutions Built to Scale</h2>
+        <p class="mt-4 text-slate-400">Tailored digital solutions engineered for speed, modern aesthetics, and maximum customer conversions.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Service 1 -->
+        <div class="glass-card p-8 rounded-3xl hover:border-indigo-500/50 transition duration-300 group reveal">
+          <div class="w-14 h-14 rounded-2xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-2xl mb-6 group-hover:scale-110 transition">
+            <i class="fa-solid fa-code"></i>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-white mb-3">Web Development</h3>
+          <p class="text-slate-400 leading-relaxed mb-6">
+            Custom-coded, lightning-fast websites crafted with modern UI/UX, smooth animations, and clean architecture that sets your brand apart.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Custom UI/UX & Modern Animations</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Ultra-Fast Loading & SEO Ready</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-indigo-400"></i> Landing Pages & Web Portals</li>
+          </ul>
+          <a href="#" data-whatsapp class="inline-flex items-center gap-2 text-indigo-400 font-semibold text-sm group-hover:translate-x-1 transition">
+            <span>Get a Quote</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="glass-card p-8 rounded-3xl border-purple-500/30 hover:border-purple-500/60 transition duration-300 group relative overflow-hidden reveal">
+          <div class="absolute top-4 right-4 px-3 py-1 rounded-full bg-purple-500/20 border border-purple-500/30 text-purple-300 text-xs font-semibold">
+            Most Popular
+          </div>
+          <div class="w-14 h-14 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 text-2xl mb-6 group-hover:scale-110 transition">
+            <i class="fa-solid fa-cart-shopping"></i>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-white mb-3">E-Commerce Website</h3>
+          <p class="text-slate-400 leading-relaxed mb-6">
+            Complete online stores (Shopify, WooCommerce & Custom) built to maximize sales, smooth checkout, and effortless inventory management.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> High-Converting Product Pages</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> Payment & COD Courier Integration</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-purple-400"></i> Mobile-First Shopping Experience</li>
+          </ul>
+          <a href="#" data-whatsapp class="inline-flex items-center gap-2 text-purple-400 font-semibold text-sm group-hover:translate-x-1 transition">
+            <span>Launch Your Store</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="glass-card p-8 rounded-3xl hover:border-cyan-500/50 transition duration-300 group reveal">
+          <div class="w-14 h-14 rounded-2xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center text-cyan-400 text-2xl mb-6 group-hover:scale-110 transition">
+            <i class="fa-solid fa-briefcase"></i>
+          </div>
+          <h3 class="font-display font-bold text-2xl text-white mb-3">Business Web</h3>
+          <p class="text-slate-400 leading-relaxed mb-6">
+            Professional corporate & service websites designed to build instant trust, capture qualified leads, and grow your company online.
+          </p>
+          <ul class="space-y-2.5 text-sm text-slate-300 mb-8">
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Corporate Brand Identity & Authority</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Direct WhatsApp & Lead Capture</li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-cyan-400"></i> Domain, SSL & 24/7 Maintenance</li>
+          </ul>
+          <a href="#" data-whatsapp class="inline-flex items-center gap-2 text-cyan-400 font-semibold text-sm group-hover:translate-x-1 transition">
+            <span>Book Free Consultation</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Work Showcase -->
+  <section id="work" class="relative z-10 py-24 px-4 sm:px-6 lg:px-8 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6 reveal">
+        <div>
+          <span class="text-indigo-400 font-semibold text-sm uppercase tracking-widest">Portfolio Highlights</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-5xl text-white">970+ Delivered Projects</h2>
+        </div>
+        <p class="text-slate-400 max-w-md">
+          A glimpse into the modern web platforms, e-commerce brands, and corporate sites crafted by the AUREVA team since 2022.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Project Card 1 -->
+        <div class="glass-card rounded-3xl overflow-hidden group reveal">
+          <div class="h-56 bg-gradient-to-br from-indigo-900/60 via-slate-900 to-purple-900/60 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-white">E-Commerce</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-slate-400 group-hover:text-white transition"></i>
+            </div>
+            <div class="my-auto text-center">
+              <div class="inline-block px-4 py-2 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md">
+                <p class="font-display font-bold text-lg text-white">LUXE APPAREL & SKINCARE</p>
+                <p class="text-xs text-indigo-300">+240% Conversion Boost</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-xl text-white">Modern D2C E-Commerce Store</h3>
+            <p class="mt-2 text-sm text-slate-400">High-speed storefront with instant checkout, WhatsApp order sync, and mobile-first UI.</p>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="glass-card rounded-3xl overflow-hidden group reveal">
+          <div class="h-56 bg-gradient-to-br from-cyan-900/50 via-slate-900 to-blue-900/50 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-white">Business Web</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-slate-400 group-hover:text-white transition"></i>
+            </div>
+            <div class="my-auto text-center">
+              <div class="inline-block px-4 py-2 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md">
+                <p class="font-display font-bold text-lg text-white">APEX CORPORATE GROUP</p>
+                <p class="text-xs text-cyan-300">Enterprise Lead Engine</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-xl text-white">Corporate Agency & Consulting</h3>
+            <p class="mt-2 text-sm text-slate-400">Executive dark-mode business platform with automated inquiry routing and SEO structure.</p>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="glass-card rounded-3xl overflow-hidden group reveal">
+          <div class="h-56 bg-gradient-to-br from-purple-900/60 via-slate-900 to-pink-900/40 p-6 flex flex-col justify-between relative overflow-hidden">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-white/10 text-xs font-medium text-white">Web Development</span>
+              <i class="fa-solid fa-arrow-up-right-from-square text-slate-400 group-hover:text-white transition"></i>
+            </div>
+            <div class="my-auto text-center">
+              <div class="inline-block px-4 py-2 rounded-xl bg-white/5 border border-white/10 backdrop-blur-md">
+                <p class="font-display font-bold text-lg text-white">NOVA TECH SAAS</p>
+                <p class="text-xs text-purple-300">99/100 PageSpeed Score</p>
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="font-display font-bold text-xl text-white">Custom Web App & Landing</h3>
+            <p class="mt-2 text-sm text-slate-400">Interactive product showcase with smooth scroll motion, custom dashboard UI, and zero bloat.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose AUREVA -->
+  <section id="why-us" class="relative z-10 py-20 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto glass-card rounded-3xl p-8 sm:p-14 border border-white/10 reveal">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <span class="text-emerald-400 font-semibold text-sm uppercase tracking-widest">Why Partner With Us</span>
+          <h2 class="mt-3 font-display font-bold text-3xl sm:text-4xl text-white leading-tight">
+            4 Years of Excellence. <br />900+ Happy Clients Worldwide.
+          </h2>
+          <p class="mt-4 text-slate-400 leading-relaxed">
+            Since 2022, AUREVA has helped startups, retail stores, and established enterprises build an unforgettable online presence. We don’t just deliver websites — we provide a dedicated <strong class="text-white">24/7 customer support team</strong> so your business never slows down.
+          </p>
+          <div class="mt-8">
+            <a href="#" data-whatsapp class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>Talk to Our 24/7 Team</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+            <i class="fa-solid fa-headset text-emerald-400 text-2xl mb-3"></i>
+            <h4 class="font-bold text-white">24/7 Support Team</h4>
+            <p class="text-xs text-slate-400 mt-1">Round-the-clock assistance whenever you need updates or help.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+            <i class="fa-solid fa-bolt text-indigo-400 text-2xl mb-3"></i>
+            <h4 class="font-bold text-white">Rapid Turnaround</h4>
+            <p class="text-xs text-slate-400 mt-1">Streamlined workflow from concept to live launch in days.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+            <i class="fa-solid fa-award text-purple-400 text-2xl mb-3"></i>
+            <h4 class="font-bold text-white">970+ Projects Done</h4>
+            <p class="text-xs text-slate-400 mt-1">Battle-tested experience across 2022–2026 in every industry.</p>
+          </div>
+          <div class="p-5 rounded-2xl bg-white/[0.03] border border-white/5">
+            <i class="fa-solid fa-shield-halved text-cyan-400 text-2xl mb-3"></i>
+            <h4 class="font-bold text-white">900+ Satisfied Clients</h4>
+            <p class="text-xs text-slate-400 mt-1">Focused on long-term partnerships and measurable ROI.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & Contact Section -->
+  <section id="contact" class="relative z-10 py-24 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-4xl mx-auto text-center reveal">
+      <h2 class="font-display font-bold text-3xl sm:text-5xl text-white">
+        Ready to Launch Your Website?
+      </h2>
+      <p class="mt-4 text-slate-400 text-lg max-w-xl mx-auto">
+        Message our 24/7 team directly on WhatsApp and get a free project roadmap & quote within minutes.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <a href="#" data-whatsapp class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-9 py-4 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base shadow-xl shadow-emerald-500/25 transition transform hover:-translate-y-0.5">
+          <i class="fa-brands fa-whatsapp text-2xl"></i>
+          <span>Message AUREVA on WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="relative z-10 border-t border-white/10 py-10 px-4 sm:px-6 lg:px-8 bg-dark/90">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2.5">
+        <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-indigo-500 to-purple-500 flex items-center justify-center font-display font-bold text-white text-sm">
+          A
+        </div>
+        <span class="font-display font-bold text-lg text-white tracking-wider">AUREVA</span>
+      </div>
+      <p class="text-xs sm:text-sm text-slate-500 text-center">
+        © 2022–2026 AUREVA Digital Agency. Web Development • E-Commerce • Business Web.
+      </p>
+      <a href="#" data-whatsapp class="text-sm text-emerald-400 hover:text-emerald-300 font-medium flex items-center gap-1.5">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>24/7 Support</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="#" data-whatsapp aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 flex items-center justify-center shadow-2xl shadow-emerald-500/40 transition transform hover:scale-110">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
